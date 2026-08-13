@@ -123,24 +123,22 @@ Next.js,Node.js, Express.js, MongoDB, JWT, Firebase Authentication, Tailwind CSS
 
 <br/>
 
-### 2. 🌳 Green Tree (Eco-Friendly Project)
+### 🏠 Rent Nest (Property Rental Platform)
 <p align="center">
-    <img src="https://res.cloudinary.com/drm4k2vxt/image/upload/v1784199951/1770043947154_eoppl3.jpg" alt="Client Side" />
+    <img src="https://res.cloudinary.com/zuclzwuy/image/upload/v1786453401/rent-nest-client-side.vercel.app__1_yxu8g4.png" alt="Rent Nest Project" />
   <br/>
- 
 </p>
-<p align="center">
- 
 
 <p align="center">
     🚀 <b>Live Website:</b> 
-    <a href="https://green-nest-ten.vercel.app/" target="_blank">Visit Site</a><br/>
-    <a href="https://github.com/abir-11/Green-Planted.git"> Client-Side </a>  <br/>
+    <a href="https://rent-nest-client-side.vercel.app/" target="_blank">Visit Site</a><br/>
+    <a href="https://github.com/abir-11/rent-nest-client-side.git" target="_blank">Client-Side Repository</a> | 
+    <a href="https://github.com/abir-11/Rent-Nest.git" target="_blank">Server-Side Repository</a> <br/>
 </p>
-A responsive web application where users can browse, purchase plants, and book plants in advance, featuring
-secure authentication and a clean, modern user interface.<br/>
 
-Technology: Next.js, Tailwind CSS, Firebase Authentication,Supabase(backend)
+A modern full-stack rental management platform designed to streamline house hunting and property management. Users can search and filter properties by location and price, list their own rental units, and manage rental requests in real time. <br/>
+
+**Technology:** Next.js, Prisma, PostgreSQL, Tailwind CSS, TypeScript, Node.js, NextAuth.js
 
 <br/>
 
