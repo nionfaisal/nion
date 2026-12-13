@@ -1,5 +1,4 @@
-![Faisal's GitHub Banner](https://res.cloudinary.com/drm4k2vxt/image/upload/v1784198889/Black_and_White_Gradient_Personal_LinkedIn_Banner_ddgvci.png)
-
+![Faisal's GitHub Banner]
 <h1 align="center">Hi 👋, I'm Md Faisal Bin Sarwar</h1>
 
 <h3 align="center">Full Stack Developer | CSE Student at United International University</h3>
